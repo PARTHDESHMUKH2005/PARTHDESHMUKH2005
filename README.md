@@ -73,7 +73,11 @@
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=PARTHDESHMUKH2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+![Apple FoundationDB](https://img.shields.io/badge/Apple_FoundationDB-2_merged_PRs-4F46E5?style=for-the-badge&logo=apple&logoColor=white)
+![QuantStorm](https://img.shields.io/badge/QuantStorm_2026-Top_10%25-06B6D4?style=for-the-badge)
+![SBI Hackathon](https://img.shields.io/badge/SBI_Hackathon-Top_15-0F172A?style=for-the-badge)
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=PARTHDESHMUKH2005&show_icons=true&hide_rank=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img height="170" src="https://streak-stats.demolab.com?user=PARTHDESHMUKH2005&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PARTHDESHMUKH2005&theme=tokyonight" alt="Contributions over the last year"/>
