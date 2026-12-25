@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=220&section=header&text=Parth%20Deshmukh&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20AI%20that%20earns%20its%20keep&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=220&section=header&text=Parth%20Deshmukh&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Forward+Deployed+%26+AI+Engineer;LLM+and+Agentic+Systems;Product+%2B+Tech+Consulting;FinTech+%7C+Sustainability+%7C+E-commerce;Open+to+Summer+2027+Internships" alt="Roles and interests"/>
 
@@ -13,7 +13,9 @@
 
 ## About Me
 
-<img align="right" width="320" alt="Coding animation" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<p align="center">
+<img width="320" alt="Coding animation" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+</p>
 
 3rd year CSE student at TIET, working where **tech, product and finance** meet. I start with the problem, then ship the solution.
 
@@ -21,8 +23,6 @@
 - **Engineering:** cloud backends, privacy-preserving systems
 - **Business:** strategy, communication, leadership
 - **Finance:** valuation, Excel and PPT modelling, risk
-
-<br clear="right"/>
 
 ## Impact
 
@@ -76,7 +76,7 @@
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=PARTHDESHMUKH2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img height="170" src="https://streak-stats.demolab.com?user=PARTHDESHMUKH2005&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PARTHDESHMUKH2005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PARTHDESHMUKH2005&theme=tokyonight" alt="Contributions over the last year"/>
 
 
 **Have a hard problem? Let's talk.**
